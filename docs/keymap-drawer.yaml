@@ -1,4 +1,11 @@
+draw_config:
+  glyphs:
+    transparent: >-
+      <svg viewBox="0 0 14 14" style="width:14px;height:14px">
+        <path d="M1 3h12L7 12Z" style="fill:none;stroke:#24292e;stroke-width:1.6;stroke-linejoin:round"/>
+      </svg>
 parse_config:
+  trans_legend: {t: "$$transparent$$", type: trans}
   mark_alternate_layer_activators: true
   raw_binding_map:
     "&caps_tap": Caps
