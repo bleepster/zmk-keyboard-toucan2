@@ -59,8 +59,10 @@ remains available when no personal keymap is supplied.
 ![Toucan2 keymap showing all seven layers](docs/toucan-keymap.svg)
 
 For dual-function keys, the center label is the tap action and the bottom label
-is the hold action. Pink keys show where to hold to enter each layer. The
-`▽` symbol marks a transparent key that inherits its binding from a lower layer.
+is the hold action. Each layer heading has its own color. The layer hold labels
+on Base and the highlighted keys in each destination layer use that layer's
+color. The `▽` symbol marks a transparent key that inherits its binding from a
+lower layer.
 
 Regenerate the diagram from the repository root with [keymap-drawer](https://github.com/caksoylar/keymap-drawer) 0.23.0.
 

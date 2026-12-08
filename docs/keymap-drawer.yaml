@@ -1,4 +1,19 @@
 draw_config:
+  svg_extra_style: |
+    #BAS { fill: #475569; }
+    #SYM, a[href="#SYM"] .layer-activator { fill: #1e40af; }
+    #NUM, a[href="#NUM"] .layer-activator { fill: #166534; }
+    #FUN, a[href="#FUN"] .layer-activator { fill: #6b21a8; }
+    #NAV, a[href="#NAV"] .layer-activator { fill: #92400e; }
+    #GEN, a[href="#GEN"] .layer-activator { fill: #9d174d; }
+    #PTR, a[href="#PTR"] .layer-activator { fill: #115e59; }
+
+    .layer-SYM rect.held { fill: #bfdbfe; }
+    .layer-NUM rect.held { fill: #bbf7d0; }
+    .layer-FUN rect.held { fill: #e9d5ff; }
+    .layer-NAV rect.held { fill: #fde68a; }
+    .layer-GEN rect.held { fill: #fbcfe8; }
+    .layer-PTR rect.held { fill: #99f6e4; }
   glyphs:
     transparent: >-
       <svg viewBox="0 0 14 14" style="width:14px;height:14px">
