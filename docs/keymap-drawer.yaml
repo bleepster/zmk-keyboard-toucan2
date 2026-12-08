@@ -1,0 +1,39 @@
+draw_config:
+  svg_extra_style: |
+    #BAS { fill: #475569; }
+    #SYM, a[href="#SYM"] .layer-activator { fill: #1e40af; }
+    #NUM, a[href="#NUM"] .layer-activator { fill: #166534; }
+    #FUN, a[href="#FUN"] .layer-activator { fill: #6b21a8; }
+    #NAV, a[href="#NAV"] .layer-activator { fill: #92400e; }
+    #GEN, a[href="#GEN"] .layer-activator { fill: #9d174d; }
+    #PTR, a[href="#PTR"] .layer-activator { fill: #115e59; }
+
+    .layer-SYM rect.held { fill: #bfdbfe; }
+    .layer-NUM rect.held { fill: #bbf7d0; }
+    .layer-FUN rect.held { fill: #e9d5ff; }
+    .layer-NAV rect.held { fill: #fde68a; }
+    .layer-GEN rect.held { fill: #fbcfe8; }
+    .layer-PTR rect.held { fill: #99f6e4; }
+  glyphs:
+    transparent: >-
+      <svg viewBox="0 0 14 14" style="width:14px;height:14px">
+        <path d="M1 3h12L7 12Z" style="fill:none;stroke:#24292e;stroke-width:1.6;stroke-linejoin:round"/>
+      </svg>
+parse_config:
+  trans_legend: {t: "$$transparent$$", type: trans}
+  mark_alternate_layer_activators: true
+  raw_binding_map:
+    "&caps_tap": Caps
+    "&kp MEH_KEY": Meh
+    "&kp HYPR_KEY": Hyper
+    "&mt MEH_KEY DEL": {t: Del, h: Meh}
+    "&mkp LCLK": L Click
+    "&mkp RCLK": R Click
+    "&mkp MCLK": M Click
+    "&bt BT_SEL 0": BT 0
+    "&bt BT_SEL 1": BT 1
+    "&bt BT_SEL 2": BT 2
+    "&bt BT_SEL 3": BT 3
+    "&bt BT_SEL 4": BT 4
+    "&bootloader": Boot
+    "&sys_reset": Reset
