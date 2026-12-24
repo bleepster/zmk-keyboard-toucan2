@@ -13,7 +13,7 @@
 
 `config/toucan.keymap` carries the Corne v4 bindings, including home-row mods
 (balanced, 200 ms tapping term, 175 ms quick tap, 125 ms prior idle), modifier
-aliases, the six original Corne v4 layers, and a Mouse layer.
+aliases, the six original Corne v4 layers, a Mouse layer, and a Macros layer.
 
 | Index | Layer | Display name | Hold from Base |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ aliases, the six original Corne v4 layers, and a Mouse layer.
 | 4 | Navigation | `NAV` | Caps Lock |
 | 5 | General | `GEN` | Z or period |
 | 6 | Mouse | `PTR` | Tab |
+| 7 | Macros | `MAC` | Del |
 
 The Caps Lock/Navigation thumb key uses a dedicated hold-tap: a tap sends
 Caps Lock with a 100 ms key-down duration to accommodate macOS's short-press
@@ -44,6 +45,16 @@ Base-layer keys. Hold Tab and F while moving a trackpad finger to drag, then
 release F before Tab. Other Mouse-layer keys are disabled except the transparent
 Tab position. Dilemma's drag-scroll and sniping keys are not included.
 
+Hold the right middle thumb key (Del) to enter Macros; tap it to send Del.
+Left-hand keys send macOS screenshot/screen-recording defaults aligned with the
+Numbers-layer `3`/`4`/`5` positions (`W` = `⌃⌘⇧4` selection to clipboard,
+`S` = `⌘⇧4` selection to file, `D` = `⌘⇧5` screenshot/recording menu,
+`V` = `⌘⇧3` full screen to file) plus Hyper window-tiling shortcuts (`F` =
+`⌃⌥⇧⌘F` Fill, `R` = `⌃⌥⇧⌘R` Return to Previous Size). Right-hand keys send
+Hyper tiling shortcuts (`H` = `⌃⌥⇧⌘H` Left, `L` = `⌃⌥⇧⌘L` Right). Map those
+four Hyper chords to `Window->Move & Resize->{Left,Right,Fill,Return to Previous Size}`
+under macOS System Settings → Keyboard → Keyboard Shortcuts → App Shortcuts → All Applications.
+
 Trackpad clicks and gestures work independently of the Mouse layer. The
 original scroll override still applies on layers 1 and 2 (Symbols and Numbers).
 Pointer movement is scaled to 1.5× using `&zip_xy_scaler 3 2` in `toucan.dtsi`.
@@ -56,7 +67,7 @@ remains available when no personal keymap is supplied.
 
 ## Keymap diagram
 
-![Toucan2 keymap showing all seven layers](docs/toucan-keymap.svg)
+![Toucan2 keymap showing all eight layers](docs/toucan-keymap.svg)
 
 For dual-function keys, the center label is the tap action and the bottom label
 is the hold action. Each layer heading has its own color. The layer hold labels
