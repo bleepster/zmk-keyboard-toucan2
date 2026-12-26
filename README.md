@@ -49,11 +49,14 @@ Hold the right middle thumb key (Del) to enter Macros; tap it to send Del.
 Left-hand keys send macOS screenshot/screen-recording defaults aligned with the
 Numbers-layer `3`/`4`/`5` positions (`W` = `⌃⌘⇧4` selection to clipboard,
 `S` = `⌘⇧4` selection to file, `D` = `⌘⇧5` screenshot/recording menu,
-`V` = `⌘⇧3` full screen to file) plus Hyper window-tiling shortcuts (`F` =
-`⌃⌥⇧⌘F` Fill, `R` = `⌃⌥⇧⌘R` Return to Previous Size). Right-hand keys send
-Hyper tiling shortcuts (`H` = `⌃⌥⇧⌘H` Left, `L` = `⌃⌥⇧⌘L` Right). Map those
-four Hyper chords to `Window->Move & Resize->{Left,Right,Fill,Return to Previous Size}`
-under macOS System Settings → Keyboard → Keyboard Shortcuts → App Shortcuts → All Applications.
+`V` = `⌘⇧3` full screen to file) plus Hyper window-tiling shortcuts (`E` =
+`⌃⌥⇧⌘E` Center, `F` = `⌃⌥⇧⌘F` Fill, `R` = `⌃⌥⇧⌘R` Return to Previous Size).
+Right-hand keys send Hyper tiling shortcuts (`H` = `⌃⌥⇧⌘H` Left, `J` =
+`⌃⌥⇧⌘J` Bottom, `K` = `⌃⌥⇧⌘K` Top, `L` = `⌃⌥⇧⌘L` Right) and Hyper multi-window
+arrangement shortcuts directly above them (`Y` = `⌃⌥⇧⌘Y` Left & Right,
+`U` = `⌃⌥⇧⌘U` Bottom & Top, `I` = `⌃⌥⇧⌘I` Top & Bottom, `O` = `⌃⌥⇧⌘O`
+Right & Left). Map those Hyper chords to the matching `Window->Move & Resize->...`
+items under macOS System Settings → Keyboard → Keyboard Shortcuts → App Shortcuts → All Applications.
 
 Trackpad clicks and gestures work independently of the Mouse layer. The
 original scroll override still applies on layers 1 and 2 (Symbols and Numbers).

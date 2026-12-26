@@ -33,9 +33,16 @@ parse_config:
     "&kp SHOT_MENU": Shot Menu
     "&kp SHOT_FULL": Shot Full
     "&kp TILE_LEFT": Tile Left
+    "&kp TILE_BOT": Tile Bottom
+    "&kp TILE_TOP": Tile Top
     "&kp TILE_RIGHT": Tile Right
     "&kp TILE_FILL": Tile Fill
     "&kp TILE_PREV": Tile Prev
+    "&kp TILE_CTR": Tile Center
+    "&kp ARR_LR": Arr L&R
+    "&kp ARR_BT": Arr B&T
+    "&kp ARR_TB": Arr T&B
+    "&kp ARR_RL": Arr R&L
     "&mkp LCLK": L Click
     "&mkp RCLK": R Click
     "&mkp MCLK": M Click

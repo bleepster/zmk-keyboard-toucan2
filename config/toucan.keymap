@@ -42,9 +42,16 @@
 #define SHOT_CLIP  LC(LG(LS(N4)))
 #define SHOT_MENU  LG(LS(N5))
 #define TILE_LEFT  LC(LS(LA(LG(H))))
+#define TILE_BOT   LC(LS(LA(LG(J))))
+#define TILE_TOP   LC(LS(LA(LG(K))))
 #define TILE_RIGHT LC(LS(LA(LG(L))))
 #define TILE_FILL  LC(LS(LA(LG(F))))
 #define TILE_PREV  LC(LS(LA(LG(R))))
+#define TILE_CTR   LC(LS(LA(LG(E))))
+#define ARR_LR     LC(LS(LA(LG(Y))))
+#define ARR_BT     LC(LS(LA(LG(U))))
+#define ARR_TB     LC(LS(LA(LG(I))))
+#define ARR_RL     LC(LS(LA(LG(O))))
 
 / {
     behaviors {
@@ -185,13 +192,13 @@
         macros_layer {
             display-name = "MAC";
 // ---------------------------------------------------------------------------------------------------------------------------------
-// |      |            |  SHOT_CLIP |            |  TILE_PREV |            |   |            |            |            |            |            |      |
-// |      |            |  SHOT_AREA |  SHOT_MENU |  TILE_FILL |            |   |  TILE_LEFT |            |            |  TILE_RIGHT|            |      |
+// |      |            |  SHOT_CLIP |  TILE_CTR  |  TILE_PREV |            |   |  ARR_LR    |  ARR_BT    |  ARR_TB    |  ARR_RL    |            |      |
+// |      |            |  SHOT_AREA |  SHOT_MENU |  TILE_FILL |            |   |  TILE_LEFT |  TILE_BOT  |  TILE_TOP  |  TILE_RIGHT|            |      |
 // |      |            |            |            |  SHOT_FULL |            |   |            |            |            |            |            |      |
 //                                  |            |            |            |   |            |  TRANS     |            |
             bindings = <
-   &none  &none       &kp SHOT_CLIP &none         &kp TILE_PREV &none           &none          &none       &none       &none           &none       &none
-   &none  &none       &kp SHOT_AREA &kp SHOT_MENU &kp TILE_FILL &none           &kp TILE_LEFT  &none       &none       &kp TILE_RIGHT  &none       &none
+   &none  &none       &kp SHOT_CLIP &kp TILE_CTR  &kp TILE_PREV &none           &kp ARR_LR     &kp ARR_BT  &kp ARR_TB  &kp ARR_RL      &none       &none
+   &none  &none       &kp SHOT_AREA &kp SHOT_MENU &kp TILE_FILL &none           &kp TILE_LEFT  &kp TILE_BOT &kp TILE_TOP &kp TILE_RIGHT &none      &none
    &none  &none       &none         &none         &kp SHOT_FULL &none           &none          &none       &none       &none           &none       &none
                                     &none         &none         &none           &none          &trans      &none
             >;
