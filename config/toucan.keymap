@@ -26,14 +26,32 @@
 #define LAYER_NAVIGATION  4
 #define LAYER_MISC        5
 #define LAYER_MOUSE       6
+#define LAYER_MACROS      7
 
 // Modifier combination aliases
-#define MEH_KEY  LC(LS(LALT))
-#define HYPR_KEY LC(LS(LA(LGUI)))
-#define CTRLSHFT LC(LSHIFT)
-#define OSSHFT   LG(LSHIFT)
-#define ALTSHFT  LA(LSHIFT)
-#define OSCTRL   LG(LCTRL)
+#define MEH_KEY    LC(LS(LALT))
+#define HYPR_KEY   LC(LS(LA(LGUI)))
+#define CTRLSHFT   LC(LSHIFT)
+#define OSSHFT     LG(LSHIFT)
+#define ALTSHFT    LA(LSHIFT)
+#define OSCTRL     LG(LCTRL)
+
+// macOS shortcut aliases (Macros layer)
+#define SHOT_FULL  LG(LS(N3))
+#define SHOT_AREA  LG(LS(N4))
+#define SHOT_CLIP  LC(LG(LS(N4)))
+#define SHOT_MENU  LG(LS(N5))
+#define TILE_LEFT  LC(LS(LA(LG(H))))
+#define TILE_BOT   LC(LS(LA(LG(J))))
+#define TILE_TOP   LC(LS(LA(LG(K))))
+#define TILE_RIGHT LC(LS(LA(LG(L))))
+#define TILE_FILL  LC(LS(LA(LG(F))))
+#define TILE_PREV  LC(LS(LA(LG(R))))
+#define TILE_CTR   LC(LS(LA(LG(E))))
+#define ARR_LR     LC(LS(LA(LG(Y))))
+#define ARR_BT     LC(LS(LA(LG(U))))
+#define ARR_TB     LC(LS(LA(LG(I))))
+#define ARR_RL     LC(LS(LA(LG(O))))
 
 / {
     behaviors {
@@ -75,12 +93,12 @@
 // |      |  ESC       |  W         |  E         |  R         |  T (LT3)   |   |  Y (LT3)   |  U         |  I         |  O         |  BSPC      |      |
 // |      |  A (GUI)   |  S (SFT)   |  D (CTL)   |  F (ALT)   |  G (LT2)   |   |  H (LT2)   |  J (ALT)   |  K (CTL)   |  L (SFT)   |  P (GUI)   |      |
 // |      |  Z (LT5)   |  X         |  C         |  V         |  B         |   |  N         |  M         |  Q         |  ,         |  . (LT5)   |      |
-//                                  | CAPS (LT4) | TAB (LT6)  | ENT (LT1)  |   | SPC (LT1)  | DEL (MEH)  | MEH        |
+//                                  | CAPS (LT4) | TAB (LT6)  | ENT (LT1)  |   | SPC (LT1)  | DEL (LT7)  | MEH        |
             bindings = <
    &none  &kp ESC     &kp W        &kp E        &kp R        &lt LAYER_FUNCTIONS T       &lt LAYER_FUNCTIONS Y  &kp U        &kp I        &kp O        &kp BSPC           &none
    &none  &hm LGUI A  &hm LSHFT S  &hm LCTRL D  &hm LALT F   &lt LAYER_NUMBERS G         &lt LAYER_NUMBERS H    &hm RALT J   &hm RCTRL K  &hm RSHFT L  &hm RGUI P         &none
    &none  &lt LAYER_MISC Z &kp X   &kp C        &kp V        &kp B                       &kp N                  &kp M        &kp Q        &kp COMMA    &lt LAYER_MISC DOT &none
-                                   &caps_nav LAYER_NAVIGATION 0 &lt LAYER_MOUSE TAB &lt LAYER_SYMBOLS RET  &lt LAYER_SYMBOLS SPACE &mt MEH_KEY DEL &kp MEH_KEY
+                                   &caps_nav LAYER_NAVIGATION 0 &lt LAYER_MOUSE TAB &lt LAYER_SYMBOLS RET  &lt LAYER_SYMBOLS SPACE &lt LAYER_MACROS DEL &kp MEH_KEY
             >;
         };
 
@@ -167,6 +185,22 @@
                 &none &kp CTRLSHFT &mkp RCLK    &kp LCTRL    &mkp LCLK &mkp MCLK   &none &none &none &none &none &none
                 &none &kp LALT     &kp LSHFT    &kp ALTSHFT  &none     &none       &none &none &none &none &none &none
                                                    &none &trans &none            &none &none &none
+            >;
+        };
+
+        // Hold the Del thumb key for macOS screenshots and window tiling shortcuts.
+        macros_layer {
+            display-name = "MAC";
+// ---------------------------------------------------------------------------------------------------------------------------------
+// |      |            |  SHOT_CLIP |  TILE_CTR  |  TILE_PREV |            |   |  ARR_LR    |  ARR_BT    |  ARR_TB    |  ARR_RL    |            |      |
+// |      |            |  SHOT_AREA |  SHOT_MENU |  TILE_FILL |            |   |  TILE_LEFT |  TILE_BOT  |  TILE_TOP  |  TILE_RIGHT|            |      |
+// |      |            |            |            |  SHOT_FULL |            |   |            |            |            |            |            |      |
+//                                  |            |            |            |   |            |  TRANS     |            |
+            bindings = <
+   &none  &none       &kp SHOT_CLIP &kp TILE_CTR  &kp TILE_PREV &none           &kp ARR_LR     &kp ARR_BT  &kp ARR_TB  &kp ARR_RL      &none       &none
+   &none  &none       &kp SHOT_AREA &kp SHOT_MENU &kp TILE_FILL &none           &kp TILE_LEFT  &kp TILE_BOT &kp TILE_TOP &kp TILE_RIGHT &none      &none
+   &none  &none       &none         &none         &kp SHOT_FULL &none           &none          &none       &none       &none           &none       &none
+                                    &none         &none         &none           &none          &trans      &none
             >;
         };
 
